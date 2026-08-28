@@ -132,7 +132,12 @@ completions before you load `oh-my-zsh` because `oh-my-zsh` will call
 The completion scripts have to be in a path that belongs to `$fpath`. Either
 link or copy them to an existing folder.
 
-Example with [`oh-my-zsh`](https://github.com/ohmyzsh/ohmyzsh):
+Homebrew installs the completion scripts into its zsh completion directory.
+Ensure that `eval "$(brew shellenv)"` runs before `compinit`; no manual links are
+needed. This works with Homebrew's different prefixes on macOS and Linux.
+
+For a manual installation cloned to `/opt/kubectx`, an example with
+[`oh-my-zsh`](https://github.com/ohmyzsh/ohmyzsh) is:
 
 ```bash
 mkdir -p ~/.oh-my-zsh/custom/completions
